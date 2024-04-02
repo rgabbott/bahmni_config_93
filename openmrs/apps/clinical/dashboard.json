@@ -10,7 +10,8 @@
                 "displayOrder":0,
                 "ageLimit":100,
                 "patientAttributes":[  
-                    "Ethiopian_Date"
+                    "Ethiopian_Date",
+		    "Original YCC Registration date"
                 ],
                 "addressFields":[  
                     "address1",
